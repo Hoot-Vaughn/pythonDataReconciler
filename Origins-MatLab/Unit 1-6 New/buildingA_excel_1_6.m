@@ -38,6 +38,7 @@ for i = 1:5
     %% DEFINE PROCESS UNITS - CREATE A MATRICES
     define_unit_HE1_6; % make sure vars match those given in the excel file
     
+    
     A1 = A(:,measured_indices);
     A2 = A(:,unmeasured_indices);
     
@@ -77,7 +78,7 @@ for i = 1:5
 
     %%
     fprintf('x = \n');
-    for j = 1:length(x)
+    for j = 1:length(x) 
         fprintf('%s    %f\n',x_labels{j},x_new(j));
     end
 

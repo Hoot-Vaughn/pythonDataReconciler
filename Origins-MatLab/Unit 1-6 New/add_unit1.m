@@ -1,4 +1,4 @@
-function [A,b] = add_unit(A,b,unit,x,vars)
+ function [A,b] = add_unit(A,b,unit,x,vars)
 % Adds heat exchanger, splitter, or mixer mass and energy balances to the
 % matrices being used for data reconciliation: A and b. Updated matricies
 % are output.
